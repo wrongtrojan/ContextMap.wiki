@@ -1,1 +1,1 @@
-Welcome to the AcademicAgent-Suite wiki!
+Welcome to the ContextMap wiki!
